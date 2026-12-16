@@ -46,10 +46,6 @@ py -m venv .venv
 
 Il risultato è `dist\ConvertiTutto.exe`. Nell'exe `pip` non viene mai eseguito (controllo `sys.frozen`). LibreOffice e Office non sono inclusi. Se l'exe non si avvia, ricompila senza `--windowed` per leggere l'errore.
 
-## Pubblicare su GitHub
-1. Installa [Git](https://git-scm.com).
-2. Su https://github.com/new crea il repository `convertitutto` **vuoto** (senza README né `.gitignore`).
-3. Nella cartella del progetto, sostituendo `TUO-UTENTE`:
 
 ```bash
 git init
