@@ -65,4 +65,8 @@ Se Git chiede chi sei, esegui `git config --global user.name "Il tuo nome"` e `g
 - L'impaginazione dei PDF può differire, soprattutto con LibreOffice.
 - Lo Stop durante una conversione con Office può lasciare aperto Word o PowerPoint. La conversione delle immagini si ferma dopo il file in corso.
 - Con Office, file protetti da password o finestre di dialogo possono bloccare la conversione: premi Stop.
-- I componenti inclusi (FFmpeg, x264, librerie HEIF) hanno licenze proprie, anche GPL: controllale prima di distribuire l'exe.
+## Licenza e crediti
+
+Questo progetto è distribuito sotto licenza **GNU General Public License v3.0 (GPL-3.0)** (vedi il file [LICENSE](LICENSE)).
+
+Questo software utilizza [FFmpeg](https://ffmpeg.org/), un progetto open source distribuito sotto licenza LGPL/GPL.
