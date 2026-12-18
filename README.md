@@ -1,4 +1,4 @@
-# ConvertiTutto
+# FLUSHDROP
 
 Convertitore di file per l'uso quotidiano, con interfaccia grafica moderna. I file vengono elaborati in locale, senza caricarli online.
 
